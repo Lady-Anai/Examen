@@ -1,0 +1,7 @@
+{
+  "name": "eventoregistro",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
